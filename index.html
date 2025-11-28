@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minha Família | Projeto Escolar</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <h1>Família & Afeto</h1>
+            <p>Um tributo digital às pessoas que importam.</p>
+            <button id="btn-tema" class="btn-glow">🌙 Alternar Tema</button>
+        </div>
+    </header>
+
+    <main>
+        <section id="intro" class="container glass-effect">
+            <h2>Bem-vindos</h2>
+            <p>Este projeto, desenvolvido para o Sábado Letivo, utiliza tecnologias web modernas para celebrar minha família. Navegue pelos cards, descubra curiosidades e interaja com os elementos.</p>
+        </section>
+
+        <section id="galeria-section">
+            <h2 class="titulo-secao">Galeria da Família</h2>
+            <div id="container-cards" class="grid-container">
+                </div>
+        </section>
+
+        <section id="mensagens-especiais" class="container">
+            <h2 class="titulo-secao">Mensagens do Coração</h2>
+            <p>Clique em um nome para revelar um detalhe especial:</p>
+            
+            <div class="botoes-wrapper">
+                <button class="btn-outline" onclick="verificarMensagem('Murilo')">Murilo</button>
+                <button class="btn-outline" onclick="verificarMensagem('Flavia')">Mãe (Flavia)</button>
+                <button class="btn-outline" onclick="verificarMensagem('Valdenira')">Vó (Valdenira)</button>
+                <button class="btn-outline" onclick="verificarMensagem('Valente')">Valente 🐶</button>
+                <button class="btn-outline" onclick="verificarMensagem('Gato')">Gato 🐱</button>
+            </div>
+
+            <div id="caixa-mensagem" class="msg-box">
+                <span id="icone-msg">✨</span>
+                <p id="texto-mensagem">Selecione um membro acima...</p>
+            </div>
+        </section>
+
+        <section class="container tech-info">
+            <h3>Ficha Técnica</h3>
+            <ul class="lista-moderna">
+                <li>👩‍💻 Desenvolvido por: Murilo</li>
+                <li>📅 Data: Novembro/2025</li>
+                <li>🚀 Tecnologias: HTML5, CSS3, ES6+</li>
+            </ul>
+        </section>
+    </main>
+
+    <footer>
+        <p>Feito com 💜 e código. &copy; 2025</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
